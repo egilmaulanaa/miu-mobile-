@@ -1,0 +1,35 @@
+# Ruang Miu — Aplikasi Mobile Offline
+
+Paket ini mengubah `index.html` Ruang Miu menjadi **Progressive Web App (PWA)**.
+Aplikasi dapat dipasang dari browser Android dan iPhone, lalu dibuka seperti aplikasi biasa.
+
+## Fitur offline
+- Tampilan dan fitur utama tetap berasal dari HTML asli.
+- Gambar, animasi, dan audio yang sudah tertanam di HTML tetap tersedia tanpa internet.
+- Service worker menyimpan halaman aplikasi agar bisa dibuka kembali saat offline.
+- Preferensi yang sebelumnya disimpan oleh aplikasi melalui `localStorage` tetap bekerja pada browser/perangkat yang sama.
+
+## Cara memasang
+
+### Android (Chrome)
+1. Upload seluruh isi folder ini ke hosting yang mendukung HTTPS.
+2. Buka alamat HTTPS aplikasi melalui Chrome.
+3. Tunggu halaman selesai dimuat sekali dengan internet.
+4. Pilih menu Chrome (⋮) → **Install app** atau **Tambahkan ke layar utama**.
+5. Buka ikon Ruang Miu. Setelah cache awal selesai, aplikasi dapat digunakan offline.
+
+### iPhone / iPad (Safari)
+1. Upload seluruh isi folder ini ke hosting yang mendukung HTTPS.
+2. Buka alamat HTTPS aplikasi melalui Safari.
+3. Tunggu halaman selesai dimuat sekali dengan internet.
+4. Tekan tombol **Share** → **Add to Home Screen / Tambahkan ke Layar Utama**.
+5. Aktifkan **Open as Web App** jika opsi tersebut muncul, lalu tekan Add.
+6. Jalankan dari ikon Ruang Miu. Setelah kunjungan awal dan cache selesai, aplikasi dapat digunakan offline.
+
+## Penting
+- PWA membutuhkan alamat **HTTPS** (atau localhost saat pengembangan). Membuka `index.html` langsung dari file manager tidak mengaktifkan service worker dan pemasangan PWA.
+- Kunjungan pertama harus dilakukan saat online agar browser mengunduh dan menyimpan cache aplikasi.
+- Tombol yang membuka WhatsApp atau telepon tetap membutuhkan internet/sinyal dan tidak dapat berfungsi offline.
+- Cache offline berlaku pada perangkat dan browser tempat aplikasi pertama kali dibuka. Jangan hapus data situs/browser jika ingin mempertahankan cache dan data lokal.
+- Font Google eksternal sudah dilepas agar tampilan tidak perlu mengambil font dari internet; perangkat menggunakan font pengganti bawaan.
+- Paket ini adalah PWA yang dapat dipasang di Android dan iPhone, bukan file APK atau IPA native dari Play Store/App Store.
